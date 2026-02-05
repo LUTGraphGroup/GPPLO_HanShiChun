@@ -1,0 +1,95 @@
+﻿subject_id,hadm_id,text,label,gender,age,age_category,extracted_dob,patients_dob
+7908,182396,"Admission Date:  [**2167-10-25**]     Discharge Date:  [**2167-10-31**]
+
+Date of Birth:   [**2121-7-14**]     Sex:  M
+
+Service:
+
+HISTORY OF THE PRESENT ILLNESS:  This is a 46-year-old man
+with a history of genotype 3A hepatitis C, alcohol abuse, and
+cirrhosis, chronic renal insufficiency, hypertension, with
+multiple hospitalizations secondary to complications of
+cirrhosis who presents with lethargy and with one episode of
+hematemesis.  The patient reports not feeling well for the
+past two to three days.  He describes feeling fatigued and
+sleepy.  Yesterday, the patient developed intermittent
+nausea, headache, and abdominal pain.
+
+
+
+
+
+
+                          [**First Name11 (Name Pattern1) **] [**Last Name (NamePattern1) 8507**], M.D.  [**MD Number(2) 22654**]
+
+Dictated By:[**Dictator Info **]
+
+MEDQUIST36
+
+D:  [**2167-11-1**]  03:43
+T:  [**2167-11-3**]  12:09
+JOB#:  [**Job Number 42194**]
+","['287.5', '45.13', '584.9']",M,46,middle_age,2121-7-14,2121-07-14 00:00:00
+11231,183363,"Admission Date: [**2140-8-27**]        Discharge Date: [**2140-8-28**]
+
+Date of Birth:                    Sex:
+
+Service: Trauma
+
+
+HISTORY:  This was a 56-year-old man who was found down with
+a dilated pupil.  He was brought to our Emergency Room.  A CT
+scan of the head showed multiple intracranial hemorrhages
+with a frontal subdural hemorrhage and subfalcine herniation.
+After evaluation by the Neurology Service, he was declared
+essentially brain dead.  He was brought to the Operating Room
+on the second hospital day for organ harvest.
+
+DISCHARGE DIAGNOSIS:  Fatal intracranial hemorrhage with
+herniation.
+
+DISPOSITION:  Deceased.
+
+
+
+                        [**First Name11 (Name Pattern1) 518**] [**Last Name (NamePattern4) **], [**MD Number(1) 17554**]
+
+Dictated By:[**Last Name (NamePattern4) 17555**]
+MEDQUIST36
+D:  [**2141-1-8**] 15:15:42
+T:  [**2141-1-8**] 15:58:22
+Job#:  [**Job Number **]
+","['272.4', '401.9', '96.71']",M,55,middle_age,None,2085-01-06 00:00:00
+3184,144347,"Admission Date:  [**2159-5-2**]     Discharge Date:  [**2159-5-14**]
+
+Date of Birth:   [**2118-7-15**]     Sex:  M
+
+Service:
+
+PREOPERATIVE DIAGNOSIS:  Esophageal cancer.
+
+HISTORY OF PRESENT ILLNESS:  Patient is a delightful
+40-year-old gentleman who was diagnosed with esophageal
+cancer.  He underwent neoadjuvant chemoradiotherapy and was
+admitted to the hospital for gastroesophageal resection.
+
+HOSPITAL COURSE:  He underwent a three incision
+esophagogastrectomy with a cervical anastomosis.  He
+tolerated the procedure well, and was discharged from the
+hospital on [**2159-5-14**], eating a liquid diet, and receiving
+the bulk of his nutrition through his jejunostomy tube.
+There were no complications during his hospital stay, which
+was completely uneventful.
+
+
+
+                          [**First Name11 (Name Pattern1) **] [**Last Name (NamePattern4) 3351**], M.D.  [**MD Number(1) 3352**]
+
+Dictated By:[**Last Name (NamePattern4) 9931**]
+
+MEDQUIST36
+
+D:  [**2159-8-16**]  18:31
+T:  [**2159-8-20**]  08:32
+JOB#:  [**Job Number 46513**]
+",['530.81'],M,40,middle_age,2118-7-15,2118-07-15 00:00:00
